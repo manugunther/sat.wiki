@@ -1,0 +1,21 @@
+## La pantalla
+
+La pantalla se divide en tres áreas principales, a la izquierda hay un tablero donde se pueden ubicar figuras geométricas; a la derecha arriba están los controles que nos permiten configurar las figuras geómetricas que habrá en el tablero; debajo de esos controles hay una lista de fórmulas. 
+
+### Manipulación de figuras
+
+La forma de agregar una figura al tablero es haciendo click en el casillero donde se quiera ubicar; esa figura tendrá la forma, tamaño y color que se muestra a la izquierda de todos los controles. Esos controles están divididos en tres grupos: forma, tamaño y color; para cada uno de esos grupos hay que elegir una alternativa, simplemente cliqueando en la opción deseada.
+
+Una vez que se ha puesto una figura en el tablero podemos eliminarla, para eso utilizamos el botón derecho; también podemos mover la figura de lugar arrastrándola hasta la nueva casilla. Si hacemos doble-click en una figura se abre un cuadro de texto donde se definen nombres para la figura; estos nombres corresponden a símbolos de constantes. Los nombres son una o dos letras en mayúscula; si queremos definir más de un nombre para una figura, debemos separarlos mediante espacio: A B XY.
+
+### Manipulación de fórmulas
+
+El espacio a la derecha es para ingresar fórmulas cuya satisfacción queremos comprobar. Si queremos agregar más fórmulas podemos usar el botón **+** y para eliminar la fórmula seleccionada tenemos el botón **-** (también podemos utilizar las teclas `Ins` y `Del` respectivamente). Para editar una fórmula hacemos doble-click en el renglón correspondiente. Para acceder a los símbolos que no están en el teclado, podemos hacer click-derecho y buscar los símbolos en el menú contextual. Allí también se encuentran los nombres de los predicados y relaciones que podemos utilizar para construir nuestras fórmulas.
+
+Para terminar de editar una fórmula utilizamos la tecla `Enter` (o `Intro`); puede ser que haya algún error en la escritura de la fórmula, en ese caso en la barra de estado se nos indica el error; en caso de dudas consultá la [[Sintaxis|sintaxis]]. Las constantes que se pueden usar son las que se han definido en el modelo geométrico.
+
+Para comprobar la satisfacción de las fórmulas se usa el botón ✓ (una tilde); solamente se comprobarán las fórmulas que no tengan variables libres. Cada fórmula es satisfecha, se muestra un tilde a la derecha de la fórmula, o no satisfecha, se muestra con una cruz roja. 
+
+### Sintaxis
+
+La aplicación de símbolos de predicados y relaciones es con puntos: lo que habitualmente se escribe `arriba(x,y)` en Sat se escribe `arriba.x.y` La notación para cuantificadores que hay en el menú derecho también es rara: `〈∀x : P.x : R.x 〉` corresponde a `(∀ x . P.x ⇒ R.x)`; en tanto `〈∃x : P.x : R.x 〉` corresponde a `(∃ x . P.x ∧ R.x)`. En la notación `〈∀ x: P.x : R.x 〉` a `P.x` se le llama rango y término a `R.x` término. Para omitir el rango podemos utilizar la constante `True`: `〈∀x : True : R.x 〉` y `〈∃x : True : R.x 〉`; es un ejercicio fácil ver que `(∀x . True ⇒ R.x)` es equivalente a `(∀x . R.x)`. También se pueden escribir los cuantificadores tradicionales `(∀x . R.x)` y `(∃x. R.x)`; sin embargo estas construcciones no están en el menú.

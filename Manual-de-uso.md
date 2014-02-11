@@ -12,7 +12,7 @@ Una vez que se ha puesto una figura en el tablero podemos eliminarla, para eso u
 
 El espacio a la derecha es para ingresar fórmulas cuya satisfacción queremos comprobar. Si queremos agregar más fórmulas podemos usar el botón **+** y para eliminar la fórmula seleccionada tenemos el botón **-** (también podemos utilizar las teclas `Ins` y `Del` respectivamente). Para editar una fórmula hacemos doble-click en el renglón correspondiente. Para acceder a los símbolos que no están en el teclado, podemos hacer click-derecho y buscar los símbolos en el menú contextual. Allí también se encuentran los nombres de los predicados y relaciones que podemos utilizar para construir nuestras fórmulas.
 
-Para terminar de editar una fórmula utilizamos la tecla `Enter` (o `Intro`); puede ser que haya algún error en la escritura de la fórmula, en ese caso en la barra de estado se nos indica el error; en caso de dudas consultá la [[Sintaxis|sintaxis]]. Las constantes que se pueden usar son las que se han definido en el modelo geométrico.
+Para terminar de editar una fórmula utilizamos la tecla `Enter` (o `Intro`); puede ser que haya algún error en la escritura de la fórmula, en ese caso en la barra de estado se nos indica el error; en caso de dudas consultá la sección sintaxis. Las constantes que se pueden usar son las que se han definido en el modelo geométrico.
 
 Para comprobar la satisfacción de las fórmulas se usa el botón ✓ (una tilde); solamente se comprobarán las fórmulas que no tengan variables libres. Cada fórmula es satisfecha, se muestra un tilde a la derecha de la fórmula, o no satisfecha, se muestra con una cruz roja. 
 

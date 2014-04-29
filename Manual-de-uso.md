@@ -14,7 +14,7 @@ El espacio a la derecha es para ingresar fórmulas cuya satisfacción queremos c
 
 Para terminar de editar una fórmula utilizamos la tecla `Enter` (o `Intro`); puede ser que haya algún error en la escritura de la fórmula, en ese caso en la barra de estado se nos indica el error; en caso de dudas consultá la sección sintaxis. Las constantes que se pueden usar son las que se han definido en el modelo geométrico.
 
-Para comprobar la satisfacción de las fórmulas se usa el botón ✓ (una tilde); solamente se comprobarán las fórmulas que no tengan variables libres. Cada fórmula es satisfecha, se muestra un tilde a la derecha de la fórmula, o no satisfecha, se muestra con una cruz roja. 
+Para comprobar la satisfacción de las fórmulas se usa el botón ✓ (una tilde); solamente se comprobarán las fórmulas que no tengan variables libres. Cada fórmula es satisfecha o no satisfecha; en el primer caso se muestra un tilde a la derecha de la fórmula, y una cruz roja en el otro caso. 
 
 ### Sintaxis
 

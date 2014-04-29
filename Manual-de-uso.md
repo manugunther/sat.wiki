@@ -1,4 +1,4 @@
-## La pantalla
+### La pantalla
 
 La pantalla se divide en tres áreas principales, a la izquierda hay un tablero donde se pueden ubicar figuras geométricas; a la derecha arriba están los controles que nos permiten configurar las figuras geómetricas que habrá en el tablero; debajo de esos controles hay una lista de fórmulas. 
 

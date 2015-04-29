@@ -19,3 +19,23 @@ Para comprobar la satisfacción de las fórmulas se usa el botón ✓ (una tilde
 ### Sintaxis
 
 La aplicación de símbolos de predicados y relaciones es con puntos: lo que habitualmente se escribe `arriba(x,y)` en Sat se escribe `arriba.x.y` La notación para cuantificadores que hay en el menú derecho también es rara: `〈∀x : P.x : R.x 〉` corresponde a `(∀ x . P.x ⇒ R.x)`; en tanto `〈∃x : P.x : R.x 〉` corresponde a `(∃ x . P.x ∧ R.x)`. En la notación `〈∀ x: P.x : R.x 〉` a `P.x` se le llama rango y término a `R.x`. Para omitir el rango podemos utilizar la constante `True`: `〈∀x : True : R.x 〉` y `〈∃x : True : R.x 〉`; es un ejercicio fácil ver que `(∀x . True ⇒ R.x)` es equivalente a `(∀x . R.x)`. También se pueden escribir los cuantificadores tradicionales `(∀x . R.x)` y `(∃x. R.x)`; sin embargo estas construcciones no están en el menú.
+
+#### Lista de símbolos
+
+A continuación se muestran los símbolos Unicode que se deben utilizar para escribir fórmulas
+- Comienzo de una cuantificación: `〈`
+- Fin de una cuantificación: `〉`
+- Símbolo para la cuantificación universal: `∀`
+- Símbolo para la cuantificación universal: `∃`
+- Símbolo para la conjunción: `∧`
+- Símbolo para la disyunción: `∨`
+- Símbolo para la implicación: `⇒`
+- Símbolo para la negación: `¬`
+- Símbolo para la equivalencia: `≡`
+
+### Ejemplos de fórmulas
+
+- Toda figura es un cuadrado:  `〈∀ x : True : Cuad.x 〉`
+- Todo triángulo es rojo: `〈∀ x : Tr.x : Rojo.x 〉`
+- La figura A está a la derecha de la figura B: `der.A.B`
+- Todo tríangulo tiene un círculo verde a su izquierda: `〈∀ x : Tr.x : 〈∃ y : Circ.y : Verde.y ∧ izq.x.y 〉`
